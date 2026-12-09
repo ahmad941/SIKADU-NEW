@@ -1,0 +1,5 @@
+| Field | Administrator | Kader |
+| --- | --- | --- |
+| Username | `admin` | `kader` |
+| Password | `password` | `password` |
+| Role | administrator (akses penuh) | kader (alur 5 meja saja) |
